@@ -1,0 +1,27 @@
+# Public ATS job board slugs for tech employers with active hiring in Mexico / LATAM.
+# These use official public unauthenticated career-page JSON APIs (Greenhouse & Lever).
+greenhouse:
+  - slug: bitso
+    name: Bitso
+  - slug: nubank
+    name: Nu (Nubank)
+  - slug: clip
+    name: Clip
+  - slug: clara
+    name: Clara
+  - slug: storicard
+    name: Stori
+  - slug: stripe
+    name: Stripe
+  - slug: datadog
+    name: Datadog
+  - slug: cloudflare
+    name: Cloudflare
+
+lever:
+  - slug: kavak
+    name: Kavak
+  - slug: konfio
+    name: Konfío
+  - slug: kueski
+    name: Kueski
